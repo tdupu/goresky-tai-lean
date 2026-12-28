@@ -1,0 +1,15 @@
+name = "RealLocusLean"
+defaultTargets = ["RealLocusLean"]
+
+# Tau Ceti upstream main 59c6e45 (Lean v4.38.0-rc2, Mathlib 3b556f8 via its manifest).
+# Upgraded 2026-12-21 from Tau Ceti 85ed098 / Mathlib 0740637 (via CliffAuto); the one
+# CliffAuto import is now reproved locally in CliffordVectorBridge.lean.
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "59c6e4584d9d4582b7963d3556b436844110024f"
+
+[[lean_lib]]
+name = "RealLocusLean"
+roots = ["ArithmeticGroup","NonemptyPieces","Residues","ChartHolomorphicFrames","ChartHolomorphicPoints","ChartHolomorphicClifford","ChartHolomorphicTube","ChartHolomorphicHodge","ChartHolomorphic","PartOneFinal","BlackBox","BlackBox.BorelClassNumber","BlackBox.CanonicalModelExists","BlackBox.CanonicalModelFunctoriality","BlackBox.ComplexConjugation","BlackBox.Defs.AnalyticModel","BlackBox.Defs.Arithmetic","BlackBox.Defs.CanonicalModel","BlackBox.Defs.ComplexPoints","BlackBox.Defs.HolomorphicDatum","BlackBox.Defs.PinkNeat","BlackBox.Defs.ReflexField","CanonicalModel","ClassNumber","CliffordVectorBridge","DomainComplex","DomainComponents","FinalTheorem","GPlus","GSpinAction","GSpinGroup","GSpinIntegral","GSpinNorm","GSpinScheme","GSpinStructure","GTAdelic","GTComparison","GTDomain","GTQuotient","GammaArithmetic","GeneralForm","Grading","Holomorphy","HyperboloidCoordinates","HyperboloidTopology","LevelN","LevelNPink","LevelOrder","MainTheorem","ModelContinuity","ModelContinuousProof","OrderBasisExists","PartOne","ProperDiscontinuity","QuadraticSpace","RealAnalytic","RealAnalyticHyperbolic","RealAnalyticQuotient","RealAnalyticSheet","RealAnalyticIsometry","RealDomain","RealQuadraticSpace","RealSignature","Reflection","ReflexField","Rohlfs","SOScheme","ShIdentification","ShManifold","ShimuraComplex","ShimuraDatum","ShimuraDatumDim4","Similarity","SimilarityHopf","StatementOne","Summary","Twist","TwistDescent","WittIndex","GTComponents","GTHopf","FinalResidues"]
+leanOptions = { autoImplicit = false }
